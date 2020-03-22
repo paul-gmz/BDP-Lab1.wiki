@@ -1,5 +1,6 @@
 # Part 2 (Map Reduce - YoutubeDataset)
 ## Problem Statement 1
+Find out what are the top 5 categories with maximum number of videos uploaded.
 ## Input
 * Mapper reads every line of the dataset and splits the line by tab ("\t") and creates a sting array called col[]. If the length of the array is greater than 4, so I dont get index out of bound exception, I get the col[3] and set as category and write the output as (category, one). Basically, for each line I get the category and set its value to 1. For example, (Entertainment, 1). 
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/code1.PNG)
