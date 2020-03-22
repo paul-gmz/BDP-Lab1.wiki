@@ -21,7 +21,7 @@ Find out what are the top 5 categories with maximum number of videos uploaded.
 ## Problem Statement 2
 Find the top 10 rated videos on youtube.
 ### Input
-* For this problem, I took similar approach. Mapper reads each line and splits it by tab "\t" and creates an array named col[]. If the length of the array is greater than 7, it sets the 1st col as videoId. Then, I check if the col[6], which should be ratings, matches the regular expression ("//d+.+") (is a number). If it matches the regular expression, I convert it to float and set as ratings. I write the output as (videoId, ratings).
+* For this problem, I took similar approach. Mapper reads each line and splits it by tab "\t" and creates an array named col[]. If the length of the array is greater than 7, it sets the 1st col as videoId. Then, I check if the col[6], which should be ratings, matches the regular expression ("//d+.+") (is a floating number). If it matches the regular expression, I convert it to float and set as ratings. I write the output as (videoId, ratings).
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/code3.PNG)
 * Reducer reads the output from the mapper, keys as Text & values as FloatWritable. It counts the number of occurrences of each Keys and sums all values(ratings) for each Keys. Eventually, it divides the sum by count and gets the average ratings for each video and writes the output as (key, result).
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/code4.PNG)
