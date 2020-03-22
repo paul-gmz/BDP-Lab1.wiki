@@ -9,9 +9,9 @@ Find out what are the top 5 categories with maximum number of videos uploaded.
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/code1.PNG)
 * Reducer reads all the output from the mapper and sums the result up by category. It writes the output as (key, result), where result is the summation of values for each categories. Basically, it sums up all the values for each key (category). For example, (Entertainment, 908). Main method sets mapper, reducer, input path, output path, output key type and output value type. 
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/code2.PNG)
-* To execute my map reduce algorithm, first I created a jar file. I then created a directory BDPLab1/input in my HDFS and put the youtube dataset in there.
+* To execute my map reduce problem, first I created a jar file. I then created a directory BDPLab1/input in my HDFS and put the youtube dataset in there.
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/1.PNG) 
-* I ran the mapreduce with below command and it successfully completed and produced the result in the outputProb1 directory. However, the result wasn't sorted by the value.
+* I ran the mapreduce with the below command and it successfully completed and produced the result in the outputProb1 directory. However, the result wasn't sorted by the value.
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/2.PNG)
 * As the requirement was to list top 5 categories with maximum number of videos uploaded, I needed the result to be sorted by the values and only display top 5. I executed this command to get the desired result `hadoop fs -cat /user/cloudera/BDPLab1/outputProb1/part-r-00000 | sort -t$'\t' -K2 -nr | head -n5 > result.txt`. This command reads the output from mapreduce, sorts it by values, displays top 5 and writes it to the results.txt file. 
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/3.PNG)
