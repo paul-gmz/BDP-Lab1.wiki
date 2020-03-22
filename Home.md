@@ -1,4 +1,7 @@
 # Part 2 (Map Reduce - YoutubeDataset)
+## Introduction
+In this lab, I attempt to solve to MapReduce problem utilizing Java language & MapReduce techniques. For the 1st problem, I figure out top 5 categories with maximum number if videos uploaded. 2nd problem identifies top 10 rated videos on YouTube. 
+
 ## Problem Statement 1
 Find out what are the top 5 categories with maximum number of videos uploaded.
 ### Input
