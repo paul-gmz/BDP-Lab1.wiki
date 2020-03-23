@@ -1,5 +1,10 @@
 # Part 2 (Map Reduce - YoutubeDataset)
-## Contribution
+## Contribution+
+Maroju, Jagadheesh (ClassId - 12) (Part 1 - MapReduce Facebook)
+Gomes, Paul (ClassId - 6) (Part 2 - MapReduce Youtube)
+Bollepalli, Sai (ClassId - 5) (Part 3 - Hive)
+Poluri, Praveen (ClassId - 14) (Part 4 - Solr)
+
 ## Introduction
 In this lab, I attempt to solve to MapReduce problem utilizing Java language & MapReduce techniques. For the 1st problem, I figure out top 5 categories with maximum number if videos uploaded. 2nd problem identifies top 10 rated videos on YouTube. 
 
@@ -39,3 +44,4 @@ Find the top 10 rated videos on youtube.
 * The final result
 ![](https://github.com/paul-gmz/BDP-Lab1/blob/master/Documentation/Screenshots/output4.PNG)
 ## Limitation/Issues
+I didn't run into any issues while executing these MapReduce problems. I have done these problems against a youtube dataset but it would be interesting if it can be performed on live youtube  data.
