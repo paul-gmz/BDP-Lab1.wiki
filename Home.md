@@ -1,5 +1,5 @@
 # Part 2 (Map Reduce - YoutubeDataset)
-## Contribution+
+## Contributions
 * Maroju, Jagadheesh (ClassId - 12) (Part 1 - MapReduce Facebook)
 * Gomes, Paul (ClassId - 6) (Part 2 - MapReduce Youtube)
 * Bollepalli, Sai (ClassId - 5) (Part 3 - Hive)
